@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Climate Action AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+
+    <!-- Header -->
+    <header>
+        <h1>🌍 Climate Action AI</h1>
+        <button class="toggle-btn" onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <!-- Carbon Footprint -->
+    <section class="card">
+        <h2>Carbon Footprint</h2>
+        <input type="number" id="electricity" placeholder="Electricity (kWh)">
+        <input type="number" id="transport" placeholder="Transport (km)">
+        <button onclick="calculateCarbon()">Calculate</button>
+        <p id="carbonResult"></p>
+    </section>
+
+    <!-- Behavior -->
+    <section class="card">
+        <h2>Sustainability Behavior</h2>
+        <label><input type="checkbox" id="recycle"> Recycling</label>
+        <label><input type="checkbox" id="bike"> Cycling</label>
+        <label><input type="checkbox" id="solar"> Solar Energy</label>
+        <button onclick="trackBehavior()">Track</button>
+        <p id="behaviorResult"></p>
+    </section>
+
+    <!-- Climate Intelligence -->
+    <section class="card">
+        <h2>Climate Intelligence Agent</h2>
+        <button onclick="getClimateIntelligence()">Analyze Risk</button>
+        <pre id="climateAIResult"></pre>
+    </section>
+
+    <!-- Chatbot Button -->
+    <div id="chatbot-btn" onclick="toggleChat()">🤖</div>
+
+    <!-- Chatbot Window -->
+    <div id="chatbot">
+        <div class="chat-header">
+            Climate AI Assistant
+            <span onclick="toggleChat()">✖</span>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="bot-msg">Hello! I am your Climate AI Assistant 🌱</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="chatInput" placeholder="Ask about climate risk...">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
